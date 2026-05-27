@@ -24,6 +24,16 @@ A house with area 110 m² is used as a test input to predict price after trainin
 
 🚀 Run the project
 
+
+📊 Project Results
+
+1. Before Training (Initial Model)
+![Before Training](before.png)
+
+2. After Training (Final Regression Line)
+![After Training](after.png)
+
+
 1. Install dependencies:
 ```bash
 pip install numpy matplotlib notebook
